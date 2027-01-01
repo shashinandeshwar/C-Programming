@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main(){
+    //I love to eat pizza!
+    /*pizza
+    is
+    the
+    best*/
+    
+    printf("My favourate food is pizza!\n");
+    printf("It's really good");
+    return 0;
+}
