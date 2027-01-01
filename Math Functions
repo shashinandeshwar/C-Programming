@@ -1,0 +1,40 @@
+#include <stdio.h>
+#include <math.h>
+#include <stdlib.h>//<---- For abs() function
+
+int main(){
+    int x = 9;
+    x = sqrt(x);
+    printf("suare root of 9 is %d\n", x);
+
+    int a = 2;
+    a = pow(a, 3);
+    printf("two to the power of three is %d\n", a);
+
+    float b = 3.14;
+    b = round(b);
+    printf("%.2f\n", b);
+
+    float c = 3.14;
+    c = ceil(c);
+    printf("%.2f\n", c);
+
+    float d = 3.9;
+    d = floor(d);
+    printf("%.2f\n", d);
+    
+    int e = -3;
+    e = abs(e);
+    printf("%d\n", e);
+
+    float f = 3;
+    f = log(f);
+    printf("%f\n", f);
+
+    float g = 45.59; //In radians 
+    g = sin(g);
+    printf("%f\n", g);
+
+    return 0;
+
+}
