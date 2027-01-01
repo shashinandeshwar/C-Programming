@@ -1,0 +1,36 @@
+#include <stdio.h>
+int main(){
+    //arithamatic operators = +  -  *  /  %  ++  -- 
+    int x = 10;
+    int y = 3;
+    int sum;
+    int sub;
+    int multi;
+    float div;
+    //for addition:
+    sum = x + y;
+    printf("%d\n", sum);
+    //for subtraction:
+    sub = x - y;
+    printf("%d\n", sub);
+    //for multiplication:
+    multi = x*y;
+    printf("%d\n", multi);
+    //for division: we need y to be float number too so that the the program will run properly
+    div = x/y;
+    printf("%f\n", div);
+    //modulus:
+    int mod;
+    mod = x % y;
+    printf("%d\n", mod);
+    //increment and decrement will be used in loops
+    /*
+    increment = x++, decrement = x--
+    #Augumented assignmeant operators:
+    suppose we want to write: x = x+3, we can write this instead: x+=3
+                              x = x-3, we can write this instead: x-=3
+                              x = x*3, we can write this instead: x*=3
+                              x = x/3, we can write this instead: x/=3
+    */
+    return 0;
+}
