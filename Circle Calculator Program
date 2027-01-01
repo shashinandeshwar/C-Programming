@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include <math.h>
+
+int main(){
+    double radius = 0.0;
+    double area = 0.0;
+    double surfaceArea = 0.0;
+    double volume = 0.0;
+    const double pi = 3.14159265358979;
+
+    printf("Enter the radius of the sphere in cm: ");
+    scanf("%lf", &radius);
+    area = pi* pow(radius, 2);
+    printf("The area of sphere when looking at 2d will be: %.2lf\n", area);
+
+    surfaceArea = 4*pi*pow(radius, 2);
+    printf("Surface area of the sphere is: %.2lf\n", surfaceArea);
+
+    volume = (4.00/3.00)*pi*pow(radius, 3);
+    printf("Volume of the sphere is: %.2lf\n", volume);
+
+    return 0;
+}
