@@ -1,0 +1,53 @@
+#include <stdio.h>
+#include <stdbool.h>
+
+int main(){
+    //variable = A reusable container for a value.
+    //          It behaves as if it were the value it contains.
+
+    //Integers:
+    int age = 19;
+    printf("You are %d years old\n", age);
+    int year = 2027;
+    printf("The current year is %d\n", year);
+    //Float:
+    float marks = 99.99;
+    printf("You score %.2f marks out of 100\n", marks);
+    //Double:
+    double pi = 3.14159265358979;
+    printf("The value of pie is %.15lf\n", pi);
+    //characters:
+    char grade = 'C';
+    printf("Your grade is %c\n", grade);
+    //array: strigs in other programming languages: You can store more than one character
+    char name[] = "Shashi Nandeshwar";
+    printf("Your name is %s\n", name);
+    char favourateFoodsYouLike[] = "I love to eat pizza, burger, samosa, dosa, okra, coffee, tea, kachori, pani-puri";
+    printf("Your facourate food is %s\n", favourateFoodsYouLike);
+    char email[] = "shashi4email@gmail.com";
+    printf("Your email is %s\n", email);
+
+    //Bool values: to work with boolean values we need to write a new headear file called "#include <stdbool.h>":
+    //Bools are binary, they are either true or false: true = 1, false =0, there are only two possible values
+    /*we tend to use bool statements more internally in the program
+    such as when working with 'if statements', with boolean we tend to not display them directly using print , we use it internally more such as
+    with an 'if statement'*/
+    //example:
+    bool isOnline = true;
+    printf("The player is %d\n", isOnline);
+    //If statement early example for bool value:
+    if(isOnline){
+        printf("You are ONLINE");
+    }
+    else{
+        printf("You are OFFLINE");
+    }
+    /*SUMMARY!!!!!
+    int = whole numbers(4 bytes in modern system)
+    float = single precision decimal number(4 bytes)
+    double = double precision decimal nunber(8 bytes)
+    char = single character(1 byte)
+    char[] = array of characters (size varies)
+    bool = true or false (1 byte, requires <stdbool.h>)*/
+    return 0;
+}
