@@ -1,0 +1,59 @@
+#include <stdio.h>
+int main(){
+    /*
+    Format specifier = special tokens that begin with a % symbol,
+                        followed by a character that specifies the data type
+                        and optional modifiers (width, precision, flags).
+                        They control how data is displayed or interpreted.
+    */
+
+    //Width: the width specifies the minimum number of characters to print
+    //Example:
+    int num1 = 1;
+    int num2 = 10;
+    int num3 = 100;
+
+    printf("-------------\n");
+    printf("Normal Output:\n");
+    printf("%d\n", num1);
+    printf("%d\n", num2);
+    printf("%d\n", num3);
+    printf("-------------\n");
+    //setting the width to 3: when we run our program, we get 3 characters to print including any spaces.
+    printf("Setting width to 3 including spaces:\n");
+    printf("%3d\n", num1);
+    printf("%3d\n", num2);
+    printf("%3d\n", num3);
+    printf("-------------\n");
+    //example with negative points: you can LEFT justify these values by adding a negative value befre the format specifier and the width:
+    printf("setting width to 3 using left justfy:\n");
+    printf("%-3d\n", num1);
+    printf("%-3d\n", num2);
+    printf("%-3d\n", num3);
+    printf("-------------\n");
+    //You can also add leading zeros, by preceding the number with a zero:
+    printf("Setting the width to 3 using leading 0s:\n");
+    printf("%03d\n", num1);
+    printf("%03d\n", num2);
+    printf("%03d\n", num3);
+    printf("-------------\n");
+    //Flags: If one of the number is negative, example:
+    int num4 = 1;
+    int num5 = 10;
+    int num6 = -100;
+    printf("Denoting whether the number is positive or negative using + or -: also knowns as flag:\n");
+    printf("%+d\n", num4);
+    printf("%+d\n", num5);
+    printf("%+d\n", num6);
+    printf("-------------\n");
+    //Precision:
+    printf("Precision:\n");
+    float price1 = 19.99;
+    float price2 = 1.50;
+    float price3 = -100.00;
+
+    printf("Original Price:\n");
+    printf("%+7.2f\n", price1);
+    printf("%+7.2f\n", price2);
+    printf("%+7.1f\n", price3);
+}
