@@ -1,0 +1,53 @@
+#include <stdio.h>
+#include <string.h>//<----this helps to remove the input buffer of the output of fgets, and it provides a lot of useful functions
+                   //     when working with strings
+int main(){
+   
+    int age = 0;
+    float gpa = 0.0f;
+    char grade = '\0';
+    char name[30] = "";
+    //if you use a variable and don't assign it value, it can lead to undefined behaviour.
+    /*if you want to assign the value to a variable before assigning them their actal value you can:
+    int age = 0;
+    float gpa = 0.0f;
+    char grade = '\0'; (null terminator)
+    char name[30] = "";
+    */
+   printf("Enter your age: ");
+   scanf("%d", &age);
+
+   printf("Enter your gpa: "); //After we enter our gpa there is a new line character in our input buffer, so when we put our value
+                               // of our gpa it then assigned it, "gpa\n", then the we hit enter, nut the only thing it took was "gpa", not 
+                               // "\n", so when we write our grade, it skips our oppourtunity to give us a chance to put our userInput for grade
+                               // so, we need to clear our input buffer before we assign our value to grade
+
+                               //Shortcut for this error is:
+                               //when writing code, we need to add a space befor %c in "%c" ie write, " %c" instead of "%c", to clear out the 
+                               //input buffer, hence solving our problem
+   scanf("%f", &gpa);
+
+   printf("Enter your grade: ");
+   scanf(" %c", &grade);//<------ Clear the input buffer by our shortcut
+
+   //printf("Enter your first name: ");
+   //scanf("%s", &name);//<----- scanf cannot read any whitespaces, ie, can't read any space so it will stop reading after it incounters a space.
+                    //so we use a different function named 'fgets' to encounter this problem.
+                    //Fullform of fgets = file get string
+    getchar();
+    printf("Enter your full name: ");
+    fgets(name, sizeof(name), stdin);//<---- fullform of stdin = standard input
+    //or write fgets(name, 30, stdin); <----manual
+    /*
+    #if we need to clear the input buffer for a new line character ie \n for fgets function, we don't have the luxury to do so by adding a space
+    before the format specifier to skip any whitespaces, so we have a seperate function for that
+    */
+   /*fgets output = YourfullName+\n, so to get rid of it you can: use the headear file: <string.h>*/
+   name[strlen(name) - 1] = '\0';//<---- now the fgets output will no longer contain the \n
+
+   printf("%d\n", age);
+   printf("%.2f\n", gpa);
+   printf("%c\n", grade);
+   printf("%s\n", name);
+   printf("%S\n", name);
+}
