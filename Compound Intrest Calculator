@@ -1,0 +1,26 @@
+#include <stdio.h>
+#include <math.h>
+
+int main(){
+    double principal = 0.0;
+    double yearlyIntrestRate = 0.0;//<---In percent
+    int yearsInvested = 0;
+    int timesCompounded = 0;
+    double compoundIntrest = 0.0;
+
+    printf("Enter the princepal amount: ");
+    scanf("%lf", &principal);
+
+    printf("Enter yearly inrrest rate: ");
+    scanf("%lf", &yearlyIntrestRate);
+
+    printf("Enter years invested: ");
+    scanf("%d", &yearsInvested);
+
+    printf("Enter times compounded: ");
+    scanf("%d", &timesCompounded);
+
+    compoundIntrest = principal * pow(1 + (yearlyIntrestRate/100)/timesCompounded, timesCompounded * yearsInvested);
+    printf("The compound Intrest is: %.2lf", compoundIntrest);
+    return 0;
+}
